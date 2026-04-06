@@ -1,0 +1,46 @@
+# LF-Project Python Dependencies
+# Linear Domain Infrared-Visible Image Fusion Framework
+# Tested with PSFusion environment configuration
+
+# Core deep learning framework (Required)
+torch>=1.10.0
+torchvision>=0.11.0
+
+# CUDA toolkit version (Specify according to your CUDA installation)
+# cudatoolkit=11.3  # Install via conda: conda install cudatoolkit=11.3
+
+# Image processing (Required)
+pillow>=8.3.2
+Pillow-SIMD>=8.3.2  # Optional: SIMD-accelerated Pillow for faster processing
+
+# Differentiable image processing (Required for some operations)
+kornia>=0.6.5
+
+# Numerical computing (Required)
+numpy>=1.20.0
+scipy>=1.7.0
+
+# Optional: Advanced image processing
+# opencv-python>=4.5.0  # Uncomment if needed for advanced image processing
+
+# Optional: Visualization
+# matplotlib>=3.3.0  # Uncomment if needed for plotting results
+
+# Optional: Progress indication
+# tqdm>=4.60.0  # Uncomment if needed for progress bars
+
+# Optional: GPU memory optimization
+# pynvml>=11.0.0  # Uncomment if needed for GPU memory monitoring
+
+# Environment Setup Notes:
+# 1. Create conda environment with CUDA support:
+#    conda create -n lf-project python=3.8
+#    conda activate lf-project
+#    conda install pytorch torchvision cudatoolkit=11.3 -c pytorch
+#    pip install -r requirements.txt
+#
+# 2. For CPU-only installation:
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#    pip install -r requirements.txt
+#
+# 3. Visit https://pytorch.org/get-started/locally/ for PyTorch installation with CUDA
